@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+*.sql
+!database/schema.sql
+public/uploads/*
+!public/uploads/.gitkeep
