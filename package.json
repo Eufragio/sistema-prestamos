@@ -7,7 +7,7 @@
     "start": "node app.js",
     "dev": "nodemon app.js",
     "setup": "node scripts/setup.js",
-    "test": "node --test test/env.test.js"
+    "test": "node --test test/env.test.js test/acerca.test.js"
   },
   "keywords": [],
   "author": "",

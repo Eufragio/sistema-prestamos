@@ -30,7 +30,7 @@
                                     <div>
                                         <h5>Capital Pendiente</h5>
                                         <h3>
-                                            <%= empresa.moneda || '$' %> 
+                                            <%= empresa.moneda || 'L' %> 
                                             <%= parseFloat((typeof totales !== 'undefined' && totales.dineroPrestado) ? totales.dineroPrestado : 0).toFixed(2) %>
                                         </h3>
                                         <small class="opacity-75">Dinero en calle</small>
@@ -46,7 +46,7 @@
                                     <div>
                                         <h5>Fondos / Ahorros</h5>
                                         <h3>
-                                            <%= empresa.moneda || '$' %> 
+                                            <%= empresa.moneda || 'L' %> 
                                             <%= parseFloat((typeof totales !== 'undefined' && totales.totalAhorros) ? totales.totalAhorros : 0).toFixed(2) %>
                                         </h3>
                                         <small class="opacity-75">Capital Captado</small>
@@ -75,7 +75,7 @@
                                     <div>
                                         <h5>Total Cobrado</h5>
                                         <h3>
-                                            <%= empresa.moneda || '$' %> 
+                                            <%= empresa.moneda || 'L' %> 
                                             <%= parseFloat((typeof totales !== 'undefined' && totales.dineroCobrado) ? totales.dineroCobrado : 0).toFixed(2) %>
                                         </h3>
                                         <small class="opacity-75">Histórico Ingresos</small>
@@ -147,7 +147,7 @@
         const datosBalance = [<%= safeBalance %>]; 
         
         // Moneda dinámica para los gráficos
-        const monedaConfig = "<%= (typeof empresa !== 'undefined' && empresa.moneda) ? empresa.moneda : '$' %>";
+        const monedaConfig = "<%= (typeof empresa !== 'undefined' && empresa.moneda) ? empresa.moneda : 'L' %>";
 
         const ctx1 = document.getElementById('chartEstados').getContext('2d');
         new Chart(ctx1, {

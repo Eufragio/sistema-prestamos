@@ -12,6 +12,11 @@ const authController = {
         res.render('login', { layout: false }); // layout: false porque el login no lleva sidebar
     },
 
+    // Página pública "Acerca de"
+    mostrarAcerca: (req, res) => {
+        res.render('acerca', { layout: false });
+    },
+
     // Procesar Login
     login: async (req, res) => {
         const { email, password } = req.body;

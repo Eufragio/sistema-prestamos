@@ -55,7 +55,7 @@
                                                         <span class="text-muted">-</span>
                                                     <% } %>
                                                 </td>
-                                                <td class="fw-bold text-danger fs-5">$ <%= parseFloat(p.monto_total).toFixed(2) %></td>
+                                                <td class="fw-bold text-danger fs-5"><%= empresa.moneda || 'L' %> <%= parseFloat(p.monto_total).toFixed(2) %></td>
                                                 <td class="text-danger"><%= fechaFin.toLocaleDateString() %></td>
                                                 <td>
                                                     <span class="badge bg-warning text-dark">+<%= diffDays %> días</span>

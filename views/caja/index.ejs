@@ -21,7 +21,7 @@
                     <div class="card card-box mb-4 text-center p-4 <%= datos.balanceDia >= 0 ? 'border-success' : 'border-danger' %>" style="border-width: 2px;">
                         <h5 class="text-muted text-uppercase ls-1">Balance Neto del Día</h5>
                         <h1 class="display-3 fw-bold <%= datos.balanceDia >= 0 ? 'text-success' : 'text-danger' %>">
-                            <%= empresa.moneda || '$' %> <%= parseFloat(datos.balanceDia).toFixed(2) %>
+                            <%= empresa.moneda || 'L' %> <%= parseFloat(datos.balanceDia).toFixed(2) %>
                         </h1>
                         <p class="mb-0 text-muted">Dinero en Efectivo generado el <%= new Date(fecha).toLocaleDateString() %></p>
                     </div>

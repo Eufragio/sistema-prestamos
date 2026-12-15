@@ -34,7 +34,7 @@ CREATE TABLE IF NOT EXISTS `configuracion` (
   `telefono` varchar(50) DEFAULT '555-0000',
   `email_contacto` varchar(100) DEFAULT 'contacto@empresa.com',
   `logo` varchar(255) DEFAULT NULL,
-  `moneda` varchar(5) DEFAULT '$',
+  `moneda` varchar(5) DEFAULT 'L',
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 

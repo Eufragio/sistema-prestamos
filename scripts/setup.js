@@ -17,7 +17,7 @@ async function setup() {
         await connection.query(schema);
 
         await connection.query(
-            "INSERT IGNORE INTO configuracion (id, nombre_empresa, moneda) VALUES (1, 'Préstamos Pro', 'S/')"
+            "INSERT IGNORE INTO configuracion (id, nombre_empresa, moneda) VALUES (1, 'Préstamos Pro', 'L')"
         );
 
         const [admins] = await connection.query("SELECT id FROM usuarios WHERE rol = 'admin' LIMIT 1");
